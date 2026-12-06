@@ -41,7 +41,7 @@ Important information about the service:
 - Presentation of the professional, project, and service differentiators.
 - Section about the history of Corte Azul in a book, after the institutional presentation, with a decorative highlight prepared to receive client material. No specific book cover or video is embedded.
 - Children's services, prices, and service policies.
-- Children's in-home service, with the text “In-home service — price to be agreed.”
+- Children's in-home service, available in the services section and in the form.
 - “Special Haircut — R$ 90,00” option in the form, intended for children without difficulty during haircuts. There is no separate card for this service.
 - Senior area with direct WhatsApp buttons, without using the children's form.
 - Five-step children's form, with browser validation and a message prepared for WhatsApp.
@@ -58,9 +58,9 @@ Important information about the service:
 | Playful Haircut | Card and option in the children's form | R$ 75,00 |
 | Special ASD Haircut | Card and option in the children's form | R$ 90,00 |
 | Special Haircut | Option in the children's form | R$ 90,00 |
-| Children's in-home service | Information in the services section | Price to be agreed |
-| Bedridden senior — Porto Alegre | Senior area, direct WhatsApp contact | R$ 80 |
-| Senior service in Viamão | Senior area, direct WhatsApp contact | R$ 70 |
+| Children's in-home service | Services section and option in the children's form | — |
+| Bedridden senior — Porto Alegre | Senior area, direct WhatsApp contact | — |
+| Senior service in Viamão | Senior area, direct WhatsApp contact | — |
 
 ## Service flow
 

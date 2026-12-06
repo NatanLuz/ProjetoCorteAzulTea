@@ -585,7 +585,7 @@ document.querySelectorAll("[data-tooltip]").forEach((element) => {
     let message = "";
     message += "FICHA DE ANAMNESE - CORTEAZUL TEA\n";
     message += "--------------------------------\n";
-    message += `Serviço: ${serviceType}\n`;
+    message += `Serviço: ${serviceLocation === "Casa" ? serviceType.replace(/\s*[–—-]\s*R\$\s*[\d.,]+/, "") : serviceType}\n`;
     message += `Nome da criança: ${childName}\n`;
     message += `Idade: ${childAge}\n`;
     message += `Nome do responsável: ${guardianName}\n`;
