@@ -1,8 +1,10 @@
-# CorteAzul T.E.A Project
+# Corte Azul T.E.A. | Service Website
 
-Institutional website developed for Jonathan Rodrigues, who is responsible for Corte Azul in Viamão, Rio Grande do Sul, Brazil. It presents humanized care for children, focusing on children with Autism Spectrum Disorder (ASD), as well as an independent service area for seniors.
+A website for a barber in Viamão, Brazil, who offers adapted haircuts for children, including children with Autism Spectrum Disorder (ASD), and separate services for older adults.
 
-**Quick links:** [Published website](https://projeto-corte-azul-tea.vercel.app/) · [Developer's GitHub repository](https://github.com/NatanLuz)
+Families can see how a visit works and use a guided form to prepare a WhatsApp message before meeting the professional. Older adults and their caregivers have a direct contact path. Scheduling and confirmation are handled by the professional, not by the website.
+
+**Quick links:** [Published website](https://projeto-corte-azul-tea.vercel.app/) · [Developer's GitHub profile](https://github.com/NatanLuz)
 
 > This documentation describes the repository code. Publication in the client's environment and the availability of external services should be verified separately.
 
@@ -19,8 +21,7 @@ Institutional website developed for Jonathan Rodrigues, who is responsible for C
 - [Quality, testing, and checklist](#quality-testing-and-checklist)
 - [Maintenance and contribution](#maintenance-and-contribution)
 - [Deployment and production](#deployment-and-production)
-- [Roadmap](#roadmap)
-- [Owners and license](#owners-and-license)
+- [Owners](#owners)
 
 ## Overview and objective
 
@@ -217,7 +218,7 @@ The repository contains static files to be served from `public`. There is no `ve
 
 Integrated scheduling, a CMS, an administration panel, email sending, analytics, and offline PWA **are not implemented** and are not delivery commitments for this maintenance.
 
-## Owners 
+## Owners
 
 - **Client:** Jonathan Rodrigues — CorteAzul T.E.A.
 - **Developer:** Natan Da Luz — [GitHub](https://github.com/NatanLuz).
